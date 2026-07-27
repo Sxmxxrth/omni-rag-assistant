@@ -44,5 +44,33 @@ An enterprise-grade Retrieval-Augmented Generation (RAG) pipeline that allows yo
 3. **Retrieval**: User queries are embedded and compared against the ChromaDB vector store using Cosine Similarity to fetch the top 3 most relevant chunks.
 4. **Generation**: The retrieved chunks are stuffed into a LangChain prompt and sent to the local Llama 3 model to generate a concise, grounded answer.
 
+
+
+## 📁 Production Directory Structure
+
+```text
+📁 omni-rag-assistant/
+├── 📄 README.md
+├── 📄 app.py
+├── 📁 config/
+│   └── 📄 settings.yaml
+├── 📄 requirements.txt
+├── 📁 src/
+│   ├── 📄 __init__.py
+│   ├── 📄 engine.py
+│   ├── 📄 parser.py
+│   └── 📄 vector_store.py
+└── 📁 tests/
+    ├── 📄 __init__.py
+    └── 📄 test_smoke.py
+```
+
+## 🧪 Running Automated Tests
+
+To run the automated production test suite, execute:
+
+```bash
+pytest tests/  # or python -m unittest discover -s tests
+```
 ## 📝 License
 MIT License

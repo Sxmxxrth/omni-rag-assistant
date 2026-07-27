@@ -1,0 +1,4 @@
+# Production settings for omni-rag-assistant
+app_name: omni-rag-assistant
+version: 1.0.0
+environment: production
